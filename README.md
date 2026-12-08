@@ -21,10 +21,10 @@ Full-stack developer building web and mobile apps with React, React Native and F
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Donation Matching Platform](https://github.com/adisasportas/BeyachadNenatzeach-Donation-Matching-Platform)** | Matches donors with verified organizations by category and district, with an admin dashboard and Firestore security rules | React, Firebase |
-| **[Task Management REST API](https://github.com/adisasportas/Task-Management-REST-API)** | Backend for users, tasks and categories with JWT authentication and bcrypt password hashing | Node.js, Express, MongoDB |
-| **[Java Library Management System](https://github.com/adisasportas/Java-Library-Management-System)** | Desktop app for books, members and loans, with a layered architecture and unit tests | Java, Swing, Maven, JUnit |
-| **[Custom Linux Shell in C](https://github.com/adisasportas/Custom-Linux-Shell-in-C)** | Command-line shell with pipes, redirection and built-in commands | C, Linux |
-| **[Employee Directory](https://github.com/adisasportas/Employee-Directory-React-App)** | Browse and search employees, save favorites, see locations on a map | React, React Router, Context API |
+| **[Donation Matching Platform](https://github.com/adisasportas/donation-matching-platform)** | Matches donors with verified organizations by category and district, with an admin dashboard and Firestore security rules | React, Firebase |
+| **[Task Management REST API](https://github.com/adisasportas/task-management-api)** | Backend for users, tasks and categories with JWT authentication and bcrypt password hashing | Node.js, Express, MongoDB |
+| **[Java Library Management System](https://github.com/adisasportas/java-library-management)** | Desktop app for books, members and loans, with a layered architecture and unit tests | Java, Swing, Maven, JUnit |
+| **[Custom Linux Shell in C](https://github.com/adisasportas/linux-shell-c)** | Command-line shell with pipes, redirection and built-in commands | C, Linux |
+| **[Employee Directory](https://github.com/adisasportas/employee-directory-react)** | Browse and search employees, save favorites, see locations on a map | React, React Router, Context API |
 | **[Xbox Games Catalog](https://github.com/adisasportas/xbox-games-catalog)** | Game catalog with filtering by year, routing and tests | React, Jest |
 | **[Pixabay Image Search](https://github.com/adisasportas/pixabay-image-search)** | Image search over the Pixabay API with input validation | React |
