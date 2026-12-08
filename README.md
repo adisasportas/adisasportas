@@ -17,6 +17,17 @@ Full-stack developer building web and mobile apps with React, React Native and F
 ![Java](https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
 
+## Currently building
+
+**Mover** is a mobile app (iOS and Android) that connects people who need towing or moving with the nearest available, top-rated driver. Code is private; the product is in active development.
+
+- Location-based matching that widens the search radius step by step until a driver accepts
+- Live tracking with distance and ETA for both sides, plus upfront pricing
+- Separate flows for customers and drivers, SMS phone verification, ratings and receipts
+- Full Hebrew, right-to-left UI
+
+**Stack:** React Native (Expo), TypeScript, Firebase (Auth, Firestore, Cloud Functions)
+
 ## Selected projects
 
 | Project | What it is | Stack | Demo |
